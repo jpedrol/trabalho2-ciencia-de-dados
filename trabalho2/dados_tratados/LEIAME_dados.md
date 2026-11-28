@@ -4,8 +4,6 @@ Todos os arquivos são `.csv` (UTF-8, separador vírgula, ponto decimal).
 
 ## Arquivos
 
-| Arquivo | Conteúdo |
-|---|---|
 | `previsoes_pib_2024.csv` | **Previsões do PIB de 2024** para os 450 municípios |
 | `previsoes_categoria_2024.csv` | **Previsões da categoria de crescimento de 2024** |
 | `painel_municipal_norte.csv` | Painel tratado município × ano (2010–2023), 6.300 linhas |
@@ -38,7 +36,7 @@ Ver `dicionario_variaveis.csv` (nome, descrição, unidade, fonte). Todas usam i
 
 ## Instruções para download
 
-- **Repositório completo:** `git clone <URL-do-repositório>` e use a pasta `dados_tratados/`.
+- **Repositório completo:** `git clone <https://github.com/jpedrol/trabalho2-ciencia-de-dados.git>` e use a pasta `dados_tratados/`.
 - **Arquivo individual no GitHub:** abra o arquivo na página do repositório → botão **Raw** → *Salvar como…* (ou botão **Download raw file**).
 - **Direto em Python:**
   ```python
