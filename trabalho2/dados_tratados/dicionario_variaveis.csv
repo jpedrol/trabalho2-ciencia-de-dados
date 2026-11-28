@@ -1,0 +1,27 @@
+variável,descrição,unidade,fonte
+cod,Código IBGE do município (7 dígitos),—,SIDRA
+ano_alvo,Ano que se deseja prever (features usam t−1; estrutura setorial t−3),ano,—
+pib_tm1,PIB a preços correntes no ano anterior,R$ mil,SIDRA 5938
+pib_t,PIB a preços correntes do ano-alvo (observado),R$ mil,SIDRA 5938
+y_g,ALVO (regressão): log-crescimento ln(PIB_t / PIB_t−1),log,derivada
+pct,Crescimento percentual do PIB em relação ao ano anterior,%,derivada
+cat,ALVO (classificação): categoria de crescimento (5 classes),categoria,derivada
+pct_tm1 / cat_tm1,Crescimento e categoria do ano t−1 (usados como baseline),% / categoria,derivada
+log_pib_tm1,Log do PIB em t−1,log(R$ mil),SIDRA 5938
+"g_tm1, g_tm2, g_tm3","Log-crescimento do PIB em t−1, t−2, t−3",log,derivada
+"g_media3, g_desvio3",Média e desvio-padrão dos três log-crescimentos anteriores,log,derivada
+g_tm1_med_uf,Mediana do log-crescimento em t−1 entre os municípios da mesma UF,log,derivada
+log_pop_tm1,Log da população residente em t−1 (estimativa/Censo 2022/interpolação),log(pessoas),"SIDRA 6579, 4714"
+log_pib_pc_tm1,Log do PIB per capita em t−1,log(R$ mil/hab),derivada
+log_area_km2,Log da área territorial,log(km²),SIDRA 4714
+sh_agro_tm3 / sh_ind_tm3 / sh_adm_tm3 / sh_serv_tm3,"Participação do VAB de agropecuária, indústria, administração pública e serviços no PIB em t−3",fração,SIDRA 5938
+sh_impostos_tm3,Participação dos impostos líquidos de subsídios no PIB em t−3,fração,SIDRA 5938
+"log_pam_valor_tm1, g_pam_valor",Log(1+valor da produção das lavouras) e sua variação em t−1,log(R$ mil),SIDRA 5457
+log_pam_area_tm1,Log(1+área plantada total) em t−1,log(ha),SIDRA 5457
+pam_intensidade,Valor da produção das lavouras / PIB em t−1,razão,derivada
+"log_bovino_tm1, g_bovino",Log(1+efetivo bovino) e sua variação em t−1,log(cabeças),SIDRA 3939
+"log_bubalino_tm1, log_suino_tm1, log_galinaceos_tm1","Log(1+efetivo) de bubalinos, suínos e galináceos em t−1",log(cabeças),SIDRA 3939
+log_leite_valor_tm1,Log(1+valor da produção de leite) em t−1,log(R$ mil),SIDRA 74
+ppm_intensidade,Valor total dos produtos de origem animal / PIB em t−1,razão,SIDRA 74
+aqui_intensidade,Valor da aquicultura / PIB em t−1 (série a partir de 2013),razão,SIDRA 3940
+uf_AC … uf_TO,Indicadoras (one-hot) da unidade da federação,0/1,—

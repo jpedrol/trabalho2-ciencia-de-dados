@@ -1,0 +1,32 @@
+{
+ "regressor": "Ridge",
+ "classificador": "Gradient Boosting",
+ "params_regressao": {
+  "Ridge": {
+   "ridge__alpha": 1000
+  },
+  "Random Forest": {
+   "randomforestregressor__max_depth": 4,
+   "randomforestregressor__min_samples_leaf": 20
+  },
+  "Gradient Boosting": {
+   "histgradientboostingregressor__learning_rate": 0.03,
+   "histgradientboostingregressor__max_depth": 2,
+   "histgradientboostingregressor__min_samples_leaf": 50
+  }
+ },
+ "params_classificacao": {
+  "Regressão Logística": {
+   "logisticregression__C": 0.1
+  },
+  "Random Forest": {
+   "randomforestclassifier__max_depth": 8,
+   "randomforestclassifier__min_samples_leaf": 5
+  },
+  "Gradient Boosting": {
+   "histgradientboostingclassifier__learning_rate": 0.1,
+   "histgradientboostingclassifier__max_depth": 4,
+   "histgradientboostingclassifier__min_samples_leaf": 20
+  }
+ }
+}

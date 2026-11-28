@@ -1,0 +1,451 @@
+cod_ibge;municipio;uf;categoria_2023_observada;crescimento_previsto_pct;categoria_prevista_classificador;categoria_prevista_regressao;modelo_classificador;modelo_regressao
+1100015;Alta Floresta D'Oeste;RO;Forte crescimento;1048;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100023;Ariquemes;RO;Forte crescimento;1138;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100031;Cabixi;RO;Crescimento moderado;1596;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100049;Cacoal;RO;Forte crescimento;1189;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100056;Cerejeiras;RO;Forte crescimento;1729;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100064;Colorado do Oeste;RO;Forte crescimento;1059;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100072;Corumbiara;RO;Forte crescimento;1504;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100080;Costa Marques;RO;Forte crescimento;1075;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100098;Espigão D'Oeste;RO;Forte crescimento;1162;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100106;Guajará-Mirim;RO;Forte crescimento;1726;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100114;Jaru;RO;Forte crescimento;1147;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100122;Ji-Paraná;RO;Forte crescimento;1239;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100130;Machadinho D'Oeste;RO;Forte crescimento;1294;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100148;Nova Brasilândia D'Oeste;RO;Forte crescimento;116;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100155;Ouro Preto do Oeste;RO;Forte crescimento;1146;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100189;Pimenta Bueno;RO;Forte crescimento;1409;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100205;Porto Velho;RO;Forte crescimento;118;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100254;Presidente Médici;RO;Forte crescimento;959;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100262;Rio Crespo;RO;Estabilidade;1498;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100288;Rolim de Moura;RO;Forte crescimento;1017;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100296;Santa Luzia D'Oeste;RO;Forte crescimento;1038;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100304;Vilhena;RO;Forte crescimento;1483;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100320;São Miguel do Guaporé;RO;Forte crescimento;94;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100338;Nova Mamoré;RO;Forte crescimento;958;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100346;Alvorada D'Oeste;RO;Forte crescimento;987;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100379;Alto Alegre dos Parecis;RO;Estabilidade;1227;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100403;Alto Paraíso;RO;Forte crescimento;1233;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100452;Buritis;RO;Forte crescimento;1246;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100502;Novo Horizonte do Oeste;RO;Forte crescimento;957;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100601;Cacaulândia;RO;Forte crescimento;1382;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100700;Campo Novo de Rondônia;RO;Forte crescimento;1145;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100809;Candeias do Jamari;RO;Forte crescimento;923;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100908;Castanheiras;RO;Forte crescimento;1134;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100924;Chupinguaia;RO;Forte crescimento;1327;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1100940;Cujubim;RO;Forte crescimento;1374;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101005;Governador Jorge Teixeira;RO;Forte crescimento;1006;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101104;Itapuã do Oeste;RO;Forte crescimento;1121;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101203;Ministro Andreazza;RO;Forte crescimento;1034;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101302;Mirante da Serra;RO;Forte crescimento;993;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101401;Monte Negro;RO;Forte crescimento;1027;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101435;Nova União;RO;Forte crescimento;1034;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101450;Parecis;RO;Forte crescimento;1189;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101468;Pimenteiras do Oeste;RO;Forte crescimento;1809;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101476;Primavera de Rondônia;RO;Estabilidade;1061;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101484;São Felipe D'Oeste;RO;Forte crescimento;1057;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101492;São Francisco do Guaporé;RO;Forte crescimento;1013;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101500;Seringueiras;RO;Forte crescimento;1167;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101559;Teixeirópolis;RO;Forte crescimento;998;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101609;Theobroma;RO;Forte crescimento;1189;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101708;Urupá;RO;Forte crescimento;956;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101757;Vale do Anari;RO;Forte crescimento;1277;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1101807;Vale do Paraíso;RO;Forte crescimento;1047;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200013;Acrelândia;AC;Forte crescimento;1056;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200054;Assis Brasil;AC;Forte crescimento;81;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200104;Brasiléia;AC;Forte crescimento;1125;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200138;Bujari;AC;Forte crescimento;837;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200179;Capixaba;AC;Forte retração;915;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200203;Cruzeiro do Sul;AC;Forte crescimento;1005;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1200252;Epitaciolândia;AC;Crescimento moderado;1237;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200302;Feijó;AC;Forte crescimento;879;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200328;Jordão;AC;Forte crescimento;911;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200336;Mâncio Lima;AC;Forte crescimento;913;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200344;Manoel Urbano;AC;Forte crescimento;852;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200351;Marechal Thaumaturgo;AC;Forte crescimento;113;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200385;Plácido de Castro;AC;Forte retração;881;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200393;Porto Walter;AC;Forte crescimento;1026;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200401;Rio Branco;AC;Forte crescimento;1295;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1200427;Rodrigues Alves;AC;Forte crescimento;1068;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200435;Santa Rosa do Purus;AC;Forte crescimento;1095;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200450;Senador Guiomard;AC;Forte crescimento;651;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200500;Sena Madureira;AC;Forte crescimento;936;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200609;Tarauacá;AC;Forte crescimento;94;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200708;Xapuri;AC;Retração;874;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1200807;Porto Acre;AC;Forte retração;928;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1300029;Alvarães;AM;Forte crescimento;96;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1300060;Amaturá;AM;Forte crescimento;1034;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1300086;Anamã;AM;Forte crescimento;962;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1300102;Anori;AM;Forte crescimento;825;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1300144;Apuí;AM;Forte crescimento;1002;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1300201;Atalaia do Norte;AM;Forte crescimento;1025;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1300300;Autazes;AM;Crescimento moderado;1093;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1300409;Barcelos;AM;Forte crescimento;1022;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1300508;Barreirinha;AM;Forte crescimento;958;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1300607;Benjamin Constant;AM;Forte crescimento;838;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1300631;Beruri;AM;Forte crescimento;861;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1300680;Boa Vista do Ramos;AM;Forte crescimento;745;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1300706;Boca do Acre;AM;Forte crescimento;1006;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1300805;Borba;AM;Crescimento moderado;1119;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1300839;Caapiranga;AM;Forte crescimento;849;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1300904;Canutama;AM;Forte crescimento;907;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1301001;Carauari;AM;Forte crescimento;100;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1301100;Careiro;AM;Forte crescimento;1034;Estabilidade;Forte crescimento;Gradient Boosting;Ridge
+1301159;Careiro da Várzea;AM;Forte crescimento;1122;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1301209;Coari;AM;Forte retração;165;Forte retração;Crescimento moderado;Gradient Boosting;Ridge
+1301308;Codajás;AM;Forte crescimento;919;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1301407;Eirunepé;AM;Forte crescimento;853;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1301506;Envira;AM;Forte crescimento;1167;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1301605;Fonte Boa;AM;Forte crescimento;659;Estabilidade;Forte crescimento;Gradient Boosting;Ridge
+1301654;Guajará;AM;Forte crescimento;1133;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1301704;Humaitá;AM;Retração;1257;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1301803;Ipixuna;AM;Forte crescimento;1059;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1301852;Iranduba;AM;Forte crescimento;607;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1301902;Itacoatiara;AM;Forte crescimento;855;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1301951;Itamarati;AM;Estabilidade;878;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1302009;Itapiranga;AM;Forte crescimento;887;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1302108;Japurá;AM;Forte crescimento;471;Forte crescimento;Crescimento moderado;Gradient Boosting;Ridge
+1302207;Juruá;AM;Forte crescimento;1077;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1302306;Jutaí;AM;Forte crescimento;617;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1302405;Lábrea;AM;Forte crescimento;1035;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1302504;Manacapuru;AM;Forte crescimento;858;Retração;Forte crescimento;Gradient Boosting;Ridge
+1302553;Manaquiri;AM;Forte crescimento;1202;Estabilidade;Forte crescimento;Gradient Boosting;Ridge
+1302603;Manaus;AM;Forte crescimento;84;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1302702;Manicoré;AM;Forte crescimento;1031;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1302801;Maraã;AM;Forte crescimento;915;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1302900;Maués;AM;Forte crescimento;1049;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1303007;Nhamundá;AM;Forte crescimento;1055;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1303106;Nova Olinda do Norte;AM;Forte crescimento;1201;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1303205;Novo Airão;AM;Forte crescimento;867;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1303304;Novo Aripuanã;AM;Forte crescimento;1014;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1303403;Parintins;AM;Forte crescimento;997;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1303502;Pauini;AM;Forte crescimento;1069;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1303536;Presidente Figueiredo;AM;Forte crescimento;1156;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1303569;Rio Preto da Eva;AM;Forte crescimento;989;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1303601;Santa Isabel do Rio Negro;AM;Estabilidade;1239;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1303700;Santo Antônio do Içá;AM;Forte crescimento;636;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1303809;São Gabriel da Cachoeira;AM;Forte crescimento;695;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1303908;São Paulo de Olivença;AM;Forte crescimento;1001;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1303957;São Sebastião do Uatumã;AM;Forte crescimento;1164;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1304005;Silves;AM;Forte crescimento;76;Forte retração;Estabilidade;Gradient Boosting;Ridge
+1304062;Tabatinga;AM;Crescimento moderado;995;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1304104;Tapauá;AM;Forte crescimento;992;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1304203;Tefé;AM;Forte crescimento;445;Forte retração;Crescimento moderado;Gradient Boosting;Ridge
+1304237;Tonantins;AM;Forte crescimento;976;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1304260;Uarini;AM;Forte crescimento;991;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1304302;Urucará;AM;Forte crescimento;1179;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1304401;Urucurituba;AM;Forte crescimento;821;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1400027;Amajari;RR;Forte crescimento;111;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1400050;Alto Alegre;RR;Forte crescimento;885;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1400100;Boa Vista;RR;Forte crescimento;1204;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1400159;Bonfim;RR;Forte crescimento;1152;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1400175;Cantá;RR;Forte crescimento;1381;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1400209;Caracaraí;RR;Forte crescimento;1152;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1400233;Caroebe;RR;Forte crescimento;1233;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1400282;Iracema;RR;Forte crescimento;1248;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1400308;Mucajaí;RR;Forte crescimento;1238;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1400407;Normandia;RR;Forte crescimento;821;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1400456;Pacaraima;RR;Forte crescimento;128;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1400472;Rorainópolis;RR;Forte crescimento;1328;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1400506;São João da Baliza;RR;Forte crescimento;218;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1400605;São Luiz do Anauá;RR;Forte crescimento;133;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1400704;Uiramutã;RR;Forte crescimento;83;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1500107;Abaetetuba;PA;Forte crescimento;1192;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1500131;Abel Figueiredo;PA;Crescimento moderado;1408;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1500206;Acará;PA;Forte crescimento;659;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1500305;Afuá;PA;Forte crescimento;658;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1500347;Água Azul do Norte;PA;Forte crescimento;1078;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1500404;Alenquer;PA;Forte crescimento;477;Forte crescimento;Crescimento moderado;Gradient Boosting;Ridge
+1500503;Almeirim;PA;Forte retração;1401;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1500602;Altamira;PA;Forte crescimento;1262;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1500701;Anajás;PA;Forte crescimento;1277;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1500800;Ananindeua;PA;Forte crescimento;856;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1500859;Anapu;PA;Crescimento moderado;1371;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1500909;Augusto Corrêa;PA;Forte crescimento;913;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1500958;Aurora do Pará;PA;Forte crescimento;1232;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501006;Aveiro;PA;Forte crescimento;801;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1501105;Bagre;PA;Forte crescimento;1108;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501204;Baião;PA;Forte crescimento;963;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1501253;Bannach;PA;Forte crescimento;1041;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501303;Barcarena;PA;Forte crescimento;1418;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501402;Belém;PA;Forte crescimento;1098;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501451;Belterra;PA;Crescimento moderado;126;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501501;Benevides;PA;Forte crescimento;941;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501576;Bom Jesus do Tocantins;PA;Forte crescimento;1026;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501600;Bonito;PA;Forte retração;2507;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501709;Bragança;PA;Forte crescimento;973;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501725;Brasil Novo;PA;Forte crescimento;116;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501758;Brejo Grande do Araguaia;PA;Forte crescimento;1203;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501782;Breu Branco;PA;Crescimento moderado;1375;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501808;Breves;PA;Forte crescimento;737;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501907;Bujaru;PA;Forte crescimento;1069;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1501956;Cachoeira do Piriá;PA;Forte crescimento;1381;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502004;Cachoeira do Arari;PA;Forte crescimento;1002;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502103;Cametá;PA;Forte crescimento;1074;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502152;Canaã dos Carajás;PA;Crescimento moderado;1095;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502202;Capanema;PA;Forte crescimento;1179;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502301;Capitão Poço;PA;Forte crescimento;1165;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1502400;Castanhal;PA;Forte crescimento;1276;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502509;Chaves;PA;Forte crescimento;855;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502608;Colares;PA;Forte crescimento;832;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502707;Conceição do Araguaia;PA;Forte crescimento;1106;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502756;Concórdia do Pará;PA;Forte crescimento;1317;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502764;Cumaru do Norte;PA;Forte crescimento;1425;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502772;Curionópolis;PA;Forte retração;1825;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502806;Curralinho;PA;Forte crescimento;863;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502855;Curuá;PA;Forte crescimento;1069;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502905;Curuçá;PA;Forte crescimento;857;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502939;Dom Eliseu;PA;Forte crescimento;1556;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1502954;Eldorado do Carajás;PA;Forte crescimento;1202;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1503002;Faro;PA;Forte crescimento;1055;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1503044;Floresta do Araguaia;PA;Forte crescimento;1609;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1503077;Garrafão do Norte;PA;Forte crescimento;93;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1503093;Goianésia do Pará;PA;Forte crescimento;1191;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1503101;Gurupá;PA;Forte crescimento;765;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1503200;Igarapé-Açu;PA;Forte crescimento;1079;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1503309;Igarapé-Miri;PA;Forte crescimento;191;Retração;Forte crescimento;Gradient Boosting;Ridge
+1503408;Inhangapi;PA;Forte crescimento;1147;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1503457;Ipixuna do Pará;PA;Estabilidade;1412;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1503507;Irituia;PA;Forte crescimento;1003;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1503606;Itaituba;PA;Crescimento moderado;1086;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1503705;Itupiranga;PA;Forte crescimento;1185;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1503754;Jacareacanga;PA;Forte crescimento;713;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1503804;Jacundá;PA;Forte crescimento;1152;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1503903;Juruti;PA;Forte retração;1276;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1504000;Limoeiro do Ajuru;PA;Forte crescimento;851;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1504059;Mãe do Rio;PA;Forte crescimento;1035;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1504109;Magalhães Barata;PA;Forte crescimento;998;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1504208;Marabá;PA;Forte retração;1507;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1504307;Maracanã;PA;Forte crescimento;977;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1504406;Marapanim;PA;Forte crescimento;965;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1504422;Marituba;PA;Forte crescimento;1393;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1504455;Medicilândia;PA;Forte crescimento;1642;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1504505;Melgaço;PA;Forte crescimento;782;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1504604;Mocajuba;PA;Forte crescimento;1378;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1504703;Moju;PA;Forte crescimento;983;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1504752;Mojuí dos Campos;PA;Retração;1245;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1504802;Monte Alegre;PA;Forte crescimento;906;Retração;Forte crescimento;Gradient Boosting;Ridge
+1504901;Muaná;PA;Forte crescimento;897;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1504950;Nova Esperança do Piriá;PA;Forte crescimento;1307;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1504976;Nova Ipixuna;PA;Forte crescimento;119;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505007;Nova Timboteua;PA;Forte crescimento;1266;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505031;Novo Progresso;PA;Forte crescimento;1236;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505064;Novo Repartimento;PA;Forte crescimento;1239;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505106;Óbidos;PA;Forte retração;1345;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505205;Oeiras do Pará;PA;Forte crescimento;1081;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1505304;Oriximiná;PA;Retração;138;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505403;Ourém;PA;Forte crescimento;915;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505437;Ourilândia do Norte;PA;Forte retração;1664;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1505486;Pacajá;PA;Crescimento moderado;1211;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505494;Palestina do Pará;PA;Forte crescimento;1076;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505502;Paragominas;PA;Forte crescimento;114;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505536;Parauapebas;PA;Crescimento moderado;1017;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505551;Pau D'Arco;PA;Forte crescimento;98;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505601;Peixe-Boi;PA;Forte crescimento;939;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505635;Piçarra;PA;Forte crescimento;1209;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505650;Placas;PA;Forte crescimento;1214;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505700;Ponta de Pedras;PA;Forte crescimento;1257;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505809;Portel;PA;Forte crescimento;1096;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1505908;Porto de Moz;PA;Forte crescimento;1047;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506005;Prainha;PA;Forte crescimento;939;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506104;Primavera;PA;Forte crescimento;641;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506112;Quatipuru;PA;Forte crescimento;947;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506138;Redenção;PA;Forte crescimento;1254;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506161;Rio Maria;PA;Forte crescimento;1054;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506187;Rondon do Pará;PA;Forte crescimento;1294;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506195;Rurópolis;PA;Forte crescimento;1167;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506203;Salinópolis;PA;Forte crescimento;1023;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506302;Salvaterra;PA;Forte crescimento;993;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506351;Santa Bárbara do Pará;PA;Forte crescimento;959;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506401;Santa Cruz do Arari;PA;Forte crescimento;906;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1506500;Santa Izabel do Pará;PA;Forte crescimento;773;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506559;Santa Luzia do Pará;PA;Forte crescimento;1096;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506583;Santa Maria das Barreiras;PA;Forte crescimento;1393;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1506609;Santa Maria do Pará;PA;Forte crescimento;889;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506708;Santana do Araguaia;PA;Forte crescimento;1556;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506807;Santarém;PA;Forte crescimento;1181;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1506906;Santarém Novo;PA;Forte crescimento;933;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507003;Santo Antônio do Tauá;PA;Forte crescimento;881;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507102;São Caetano de Odivelas;PA;Forte crescimento;824;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507151;São Domingos do Araguaia;PA;Forte crescimento;1108;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507201;São Domingos do Capim;PA;Forte crescimento;955;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507300;São Félix do Xingu;PA;Forte crescimento;1261;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507409;São Francisco do Pará;PA;Forte crescimento;1096;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507458;São Geraldo do Araguaia;PA;Forte crescimento;1172;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507466;São João da Ponta;PA;Forte crescimento;986;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507474;São João de Pirabas;PA;Forte crescimento;1025;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507508;São João do Araguaia;PA;Forte crescimento;1138;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507607;São Miguel do Guamá;PA;Forte crescimento;915;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507706;São Sebastião da Boa Vista;PA;Forte crescimento;1028;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507755;Sapucaia;PA;Forte crescimento;1254;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507805;Senador José Porfírio;PA;Crescimento moderado;1005;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507904;Soure;PA;Forte crescimento;859;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507953;Tailândia;PA;Forte crescimento;1197;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507961;Terra Alta;PA;Forte crescimento;974;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1507979;Terra Santa;PA;Forte retração;444;Forte retração;Crescimento moderado;Gradient Boosting;Ridge
+1508001;Tomé-Açu;PA;Forte crescimento;936;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1508035;Tracuateua;PA;Forte crescimento;885;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1508050;Trairão;PA;Forte crescimento;1286;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1508084;Tucumã;PA;Forte crescimento;1292;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1508100;Tucuruí;PA;Forte retração;339;Forte retração;Crescimento moderado;Gradient Boosting;Ridge
+1508126;Ulianópolis;PA;Crescimento moderado;1262;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1508159;Uruará;PA;Forte crescimento;1245;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1508209;Vigia;PA;Forte crescimento;808;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1508308;Viseu;PA;Forte crescimento;914;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1508357;Vitória do Xingu;PA;Retração;447;Retração;Crescimento moderado;Gradient Boosting;Ridge
+1508407;Xinguara;PA;Forte crescimento;1267;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1600055;Serra do Navio;AP;Forte crescimento;1204;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1600105;Amapá;AP;Forte crescimento;1188;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1600154;Pedra Branca do Amapari;AP;Retração;1821;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1600204;Calçoene;AP;Forte crescimento;1024;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1600212;Cutias;AP;Forte crescimento;1244;Estabilidade;Forte crescimento;Gradient Boosting;Ridge
+1600238;Ferreira Gomes;AP;Forte crescimento;515;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1600253;Itaubal;AP;Forte crescimento;1045;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1600279;Laranjal do Jari;AP;Forte crescimento;914;Crescimento moderado;Forte crescimento;Gradient Boosting;Ridge
+1600303;Macapá;AP;Forte crescimento;1037;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1600402;Mazagão;AP;Forte crescimento;1003;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1600501;Oiapoque;AP;Forte crescimento;1073;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1600535;Porto Grande;AP;Forte crescimento;1186;Estabilidade;Forte crescimento;Gradient Boosting;Ridge
+1600550;Pracuúba;AP;Forte crescimento;1347;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1600600;Santana;AP;Forte crescimento;97;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1600709;Tartarugalzinho;AP;Forte crescimento;1285;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1600808;Vitória do Jari;AP;Forte crescimento;1254;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1700251;Abreulândia;TO;Forte crescimento;133;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1700301;Aguiarnópolis;TO;Estabilidade;1458;Estabilidade;Forte crescimento;Gradient Boosting;Ridge
+1700350;Aliança do Tocantins;TO;Forte crescimento;141;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1700400;Almas;TO;Forte crescimento;1135;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1700707;Alvorada;TO;Forte crescimento;1104;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1701002;Ananás;TO;Forte crescimento;1123;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1701051;Angico;TO;Forte crescimento;1238;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1701101;Aparecida do Rio Negro;TO;Retração;1704;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1701309;Aragominas;TO;Forte crescimento;1144;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1701903;Araguacema;TO;Forte crescimento;1302;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1702000;Araguaçu;TO;Forte crescimento;1174;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1702109;Araguaína;TO;Forte crescimento;1142;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1702158;Araguanã;TO;Forte crescimento;1164;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1702208;Araguatins;TO;Forte retração;1223;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1702307;Arapoema;TO;Crescimento moderado;1695;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1702406;Arraias;TO;Forte crescimento;1343;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1702554;Augustinópolis;TO;Forte crescimento;1115;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1702703;Aurora do Tocantins;TO;Forte crescimento;1186;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1702901;Axixá do Tocantins;TO;Crescimento moderado;1147;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1703008;Babaçulândia;TO;Forte crescimento;1337;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1703057;Bandeirantes do Tocantins;TO;Forte crescimento;39;Forte retração;Crescimento moderado;Gradient Boosting;Ridge
+1703073;Barra do Ouro;TO;Forte retração;161;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1703107;Barrolândia;TO;Forte crescimento;1392;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1703206;Bernardo Sayão;TO;Forte crescimento;133;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1703305;Bom Jesus do Tocantins;TO;Forte retração;1703;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1703602;Brasilândia do Tocantins;TO;Forte retração;1948;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1703701;Brejinho de Nazaré;TO;Crescimento moderado;1704;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1703800;Buriti do Tocantins;TO;Crescimento moderado;1323;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1703826;Cachoeirinha;TO;Forte crescimento;985;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1703842;Campos Lindos;TO;Forte retração;2335;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1703867;Cariri do Tocantins;TO;Forte crescimento;1402;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1703883;Carmolândia;TO;Forte crescimento;1125;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1703891;Carrasco Bonito;TO;Forte retração;1311;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1703909;Caseara;TO;Forte crescimento;178;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1704105;Centenário;TO;Forte crescimento;1087;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1704600;Chapada de Areia;TO;Forte crescimento;1212;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1705102;Chapada da Natividade;TO;Forte retração;1473;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1705508;Colinas do Tocantins;TO;Crescimento moderado;1086;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1705557;Combinado;TO;Forte crescimento;127;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1705607;Conceição do Tocantins;TO;Forte crescimento;1261;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1706001;Couto Magalhães;TO;Forte crescimento;1416;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1706100;Cristalândia;TO;Forte crescimento;1514;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1706258;Crixás do Tocantins;TO;Forte retração;1757;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1706506;Darcinópolis;TO;Crescimento moderado;1949;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1707009;Dianópolis;TO;Estabilidade;1398;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1707108;Divinópolis do Tocantins;TO;Forte retração;1431;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1707207;Dois Irmãos do Tocantins;TO;Forte crescimento;1311;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1707306;Dueré;TO;Forte crescimento;1189;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1707405;Esperantina;TO;Forte crescimento;1346;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1707553;Fátima;TO;Forte crescimento;1272;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1707652;Figueirópolis;TO;Forte crescimento;1465;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1707702;Filadélfia;TO;Forte crescimento;1027;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1708205;Formoso do Araguaia;TO;Forte crescimento;1513;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1708254;Tabocão;TO;Forte retração;260;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1708304;Goianorte;TO;Forte retração;1409;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1709005;Goiatins;TO;Forte crescimento;1201;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1709302;Guaraí;TO;Forte crescimento;1317;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1709500;Gurupi;TO;Forte crescimento;126;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1709807;Ipueiras;TO;Forte crescimento;116;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1710508;Itacajá;TO;Forte crescimento;143;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1710706;Itaguatins;TO;Forte crescimento;1066;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1710904;Itapiratins;TO;Retração;1775;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1711100;Itaporã do Tocantins;TO;Forte crescimento;1263;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1711506;Jaú do Tocantins;TO;Forte crescimento;1384;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1711803;Juarina;TO;Forte crescimento;1203;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1711902;Lagoa da Confusão;TO;Forte crescimento;1981;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1711951;Lagoa do Tocantins;TO;Crescimento moderado;1537;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1712009;Lajeado;TO;Forte retração;1268;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1712157;Lavandeira;TO;Forte crescimento;1199;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1712405;Lizarda;TO;Forte crescimento;1443;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1712454;Luzinópolis;TO;Crescimento moderado;1969;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1712504;Marianópolis do Tocantins;TO;Forte crescimento;1384;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1712702;Mateiros;TO;Forte crescimento;106;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1712801;Maurilândia do Tocantins;TO;Forte crescimento;1292;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1713205;Miracema do Tocantins;TO;Forte crescimento;862;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1713304;Miranorte;TO;Forte crescimento;142;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1713601;Monte do Carmo;TO;Forte crescimento;1414;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1713700;Monte Santo do Tocantins;TO;Forte crescimento;1265;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1713809;Palmeiras do Tocantins;TO;Forte crescimento;1161;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1713957;Muricilândia;TO;Forte crescimento;1191;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1714203;Natividade;TO;Forte crescimento;855;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1714302;Nazaré;TO;Forte crescimento;1008;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1714880;Nova Olinda;TO;Forte crescimento;1462;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1715002;Nova Rosalândia;TO;Retração;1545;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1715101;Novo Acordo;TO;Forte crescimento;777;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1715150;Novo Alegre;TO;Forte crescimento;1291;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1715259;Novo Jardim;TO;Forte crescimento;1324;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1715507;Oliveira de Fátima;TO;Forte crescimento;98;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1715705;Palmeirante;TO;Crescimento moderado;1181;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1715754;Palmeirópolis;TO;Forte crescimento;1212;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1716109;Paraíso do Tocantins;TO;Forte crescimento;1117;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1716208;Paranã;TO;Forte crescimento;785;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1716307;Pau D'Arco;TO;Forte crescimento;1312;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1716505;Pedro Afonso;TO;Forte crescimento;1172;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1716604;Peixe;TO;Retração;963;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1716653;Pequizeiro;TO;Forte retração;1312;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1716703;Colméia;TO;Forte crescimento;1099;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1717008;Pindorama do Tocantins;TO;Crescimento moderado;1211;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1717206;Piraquê;TO;Retração;1422;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1717503;Pium;TO;Forte crescimento;1528;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1717800;Ponte Alta do Bom Jesus;TO;Forte crescimento;1191;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1717909;Ponte Alta do Tocantins;TO;Forte crescimento;1234;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718006;Porto Alegre do Tocantins;TO;Forte crescimento;1189;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718204;Porto Nacional;TO;Forte retração;2152;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718303;Praia Norte;TO;Forte retração;1082;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718402;Presidente Kennedy;TO;Forte crescimento;958;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718451;Pugmil;TO;Forte crescimento;1177;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718501;Recursolândia;TO;Forte retração;1188;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718550;Riachinho;TO;Forte crescimento;1213;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718659;Rio da Conceição;TO;Forte crescimento;893;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1718709;Rio dos Bois;TO;Forte retração;1644;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718758;Rio Sono;TO;Forte crescimento;1234;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718808;Sampaio;TO;Forte retração;1947;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718840;Sandolândia;TO;Forte crescimento;122;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718865;Santa Fé do Araguaia;TO;Crescimento moderado;140;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718881;Santa Maria do Tocantins;TO;Forte crescimento;1966;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718899;Santa Rita do Tocantins;TO;Forte crescimento;1375;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1718907;Santa Rosa do Tocantins;TO;Forte retração;1438;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1719004;Santa Tereza do Tocantins;TO;Forte crescimento;1073;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1720002;Santa Terezinha do Tocantins;TO;Forte crescimento;1164;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1720101;São Bento do Tocantins;TO;Forte crescimento;1229;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1720150;São Félix do Tocantins;TO;Forte crescimento;1035;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1720200;São Miguel do Tocantins;TO;Crescimento moderado;1121;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1720259;São Salvador do Tocantins;TO;Forte crescimento;1217;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1720309;São Sebastião do Tocantins;TO;Forte crescimento;1152;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1720499;São Valério;TO;Forte crescimento;1313;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1720655;Silvanópolis;TO;Estabilidade;1497;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1720804;Sítio Novo do Tocantins;TO;Forte crescimento;912;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1720853;Sucupira;TO;Forte crescimento;1755;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1720903;Taguatinga;TO;Forte crescimento;1025;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1720937;Taipas do Tocantins;TO;Forte crescimento;1224;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1720978;Talismã;TO;Forte crescimento;1584;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1721000;Palmas;TO;Forte crescimento;1114;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1721109;Tocantínia;TO;Forte crescimento;525;Forte retração;Forte crescimento;Gradient Boosting;Ridge
+1721208;Tocantinópolis;TO;Forte crescimento;1017;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1721257;Tupirama;TO;Forte retração;2215;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1721307;Tupiratins;TO;Forte crescimento;1355;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1722081;Wanderlândia;TO;Forte crescimento;934;Forte crescimento;Forte crescimento;Gradient Boosting;Ridge
+1722107;Xambioá;TO;Forte crescimento;452;Forte crescimento;Crescimento moderado;Gradient Boosting;Ridge
